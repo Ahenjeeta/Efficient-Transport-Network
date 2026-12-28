@@ -61,7 +61,7 @@ In the plot, "restricted" means only edges with ρ > 1 can be removed, and
 
 ```
 pip install numpy networkx matplotlib
-python effective_transport_network.py
+python efficient_transport_network.py
 ```
 
 The full run takes a few minutes.
